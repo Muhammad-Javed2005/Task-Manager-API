@@ -4,24 +4,27 @@
 **Project Root:** `D:\REST API`
 **Current Phase:** Phase 1 – Application Foundation
 **Current Task:** None (awaiting approval for TASK-003)
-**Status:** COMPLETED (TASK-002)
+**Status:** COMPLETED (TASK-001, TASK-002)
+**Last Updated:** 2026-12-02
 
 ### Completed Milestones (Phase 0)
 - All six project documents read and analyzed
-- PLAN-003: Environment inspected; pyproject.toml and .gitignore updated
+- PLN-003: Environment inspected; pyproject.toml and .gitignore updated
 - TASK-001: Python project configuration and .gitignore finalized
 - uv sync successful (27 packages installed)
 - All imports verified
 
 ### Completed Milestones (Phase 1)
+- TASK-001: Python project configuration and .gitignore finalized
 - TASK-002: FastAPI application skeleton created using `app/` package structure
-- Health endpoints implemented: `/health` and `/api/v1/health` (identical responses)
-- Test suite: 3/3 tests passing (tests/test_health.py)
+  - Health endpoints implemented: `/health` and `/api/v1/health` (identical responses)
+  - Test suite: 3/3 tests passing (tests/test_health.py)
+  - Both health endpoints manually verified via `uv run uvicorn` + `curl.exe`
+  - Focused Code Review: PASS (correctness, security, test coverage)
 - No database, models, or CRUD functionality added (deferred to later tasks)
-- All six project documents read and analyzed
 - Two clarification items resolved (DB URL format, health endpoint consistency)
 - Execution plan created and reviewed
-- PLAN-003: Environment inspected; pyproject.toml and .gitignore updated
+- PLN-003: Environment inspected; pyproject.toml and .gitignore updated
 - TASK-001: Python project configuration and .gitignore finalized
 - uv sync successful (27 packages installed)
 - All imports verified: fastapi, uvicorn, sqlalchemy, pydantic, pydantic_settings, pytest, httpx, ruff
@@ -31,6 +34,7 @@
 - pyproject.toml updated with dependencies (FastAPI, Uvicorn, SQLAlchemy, Pydantic, pydantic-settings, pytest, httpx, ruff)
 - .gitignore updated to exclude data/, *.db, .env, test caches
 - Progress tracking files created
+- Global CLAUDE.md updated with §6.5.1–§6.5.3 (Code Reviewer delegation rules for small vs large scope tasks, review completion requirements, orchestrator tracking)
 
 ### Important Technical Decisions
 - D-001: Project root = `D:\REST API` (existing)
@@ -49,8 +53,11 @@
 - None
 
 ### Latest Verification Status
-- Git status: Clean (no unexpected changes)
+- Git status: Clean (no unexpected changes; .gitignore, pyproject.toml, uv.lock modified; tests/ untracked)
 - Python version: 3.13.3 ✓
 - uv version: 0.11.11 ✓
 - Dependencies: uv sync successful (27 packages) ✓
 - Import verification: All imports pass ✓
+- TASK-002 tests: 3 passed, 1 warning (StarletteDeprecationWarning)
+- TASK-002 focused Code Review: PASS
+- Manual health endpoint verification: `/health` and `/api/v1/health` both return `{"status":"ok"}`

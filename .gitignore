@@ -8,3 +8,18 @@ wheels/
 
 # Virtual environments
 .venv
+
+# SQLite databases and data folder
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment and local settings
+.env
+.env.local
+
+# Test and coverage caches
+.pytest_cache/
+.coverage
+htmlcov/

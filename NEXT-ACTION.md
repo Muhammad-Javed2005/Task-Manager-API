@@ -16,3 +16,4 @@
 ### Notes
 - No application features to be implemented yet
 - Waiting for user approval before TASK-002
+
